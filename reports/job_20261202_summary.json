@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "category": "job",
+  "article_count": 74,
+  "source_count": 6,
+  "matched_count": 74,
+  "top_entities": [
+    {
+      "name": "SourceSignal",
+      "count": 52
+    },
+    {
+      "name": "Industry",
+      "count": 49
+    },
+    {
+      "name": "EmploymentTrend",
+      "count": 30
+    },
+    {
+      "name": "JobGeneral",
+      "count": 24
+    },
+    {
+      "name": "JobTitle",
+      "count": 24
+    },
+    {
+      "name": "Company",
+      "count": 10
+    },
+    {
+      "name": "EmploymentType",
+      "count": 4
+    },
+    {
+      "name": "TechStack",
+      "count": 2
+    }
+  ],
+  "sources": {
+    "Samsung Careers": 1,
+    "Kakao Careers": 1,
+    "매일경제 취업": 44,
+    "HR Dive": 14,
+    "Indeed Hiring Lab": 1,
+    "한국경제": 13
+  },
+  "generated_at": "2026-12-01T23:30:33.705523+00:00"
+}
